@@ -20,6 +20,7 @@
     { "group": "mods", "repo": "josepi909/bitwig-mods", "note": "Mods by josepi909: Project Preview and Project Browser on the Dashboard" },
     { "group": "mods", "repo": "Bitwigmods/Bitwig-mods", "note": "Mods by BitwigMods: Visual Device Browser, Inspector Font Control (free to try, paid licence for the full version)" },
     { "group": "mods", "repo": "hlozvil/bitwig-mods", "note": "Mods by hlozvil: Browser Categories Sidebar, Device Title Bar on Top, Pinned Master Track" },
+    { "group": "mods", "repo": "sgorpi/bitwig-mods", "note": "Mods by Sgorpi: Piano Roll: Tracker, a tracker-style pattern editor in the Detail Editor" },
     { "group": "devices", "repo": "hlozvil/bitwig-mods", "note": "Devices by hlozvil: Sync Scope (folder devices)" },
     { "group": "themes", "repo": "hlozvil/bitwig-mods", "note": "Themes by hlozvil: Minimal Medium Dark (folder themes)" }
   ]
