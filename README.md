@@ -30,6 +30,7 @@ For manual installation, follow the instructions in the individual source reposi
 | Devices | [redtile21/Patchbay-devices](https://github.com/redtile21/Patchbay-devices) | Devices by redtile21: the EB BlackStrip channel strip, nine processing units, EB Enhance and EB Visualizer. |
 | Mods | [kalifrn6-art/bitwig-superpowers](https://github.com/kalifrn6-art/bitwig-superpowers) | Superpowers by kalifrn: Spectra Stretch, Track Freeze, Capture MIDI, MIDI Tools, MIDI Comp, Audio Tools, Arranger Fit, Parameter Nudge, Clean Waveforms, Export with FX and more. |
 | Mods | [PopolQue/bitwig-mods](https://github.com/PopolQue/bitwig-mods) | Mods by PopolQue for the Grid: Grid Blueprints, Grid Containers, Grid Smart Rename. |
+| Mods | [sgorpi/bitwig-mods](https://github.com/sgorpi/bitwig-mods) | Mods by Sgorpi: Piano Roll: Tracker, a tracker-style pattern editor in the Detail Editor. |
 
 ## How the repository is laid out
 
